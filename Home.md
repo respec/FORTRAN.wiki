@@ -1,6 +1,4 @@
-Welcome to the FORTRAN wiki!
-
-Instructions for Rebuilding and Testing HSPF 12.5
+## Instructions for Rebuilding and Testing HSPF 12.5
 
 The following instructions have been prepared to assist in compiling and testing HSPF.  These instructions assume that the user has installed Lahey Fortran90 Version 4.50i and version 4.0 or later of BASINS.  The instructions include specific details for obtaining the HSPF code and test runs, rebuilding the HSPF Message WDM, setting the version number for the DLL, recompiling the HSPF library, rebuilding the DLL, and running the HSPF test runs.
 
