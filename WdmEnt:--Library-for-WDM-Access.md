@@ -1,8 +1,8 @@
 **LOG_MSG**		
 write message to error.fil
 
-**F90_MSG**	
- (atcWDM) calls LOG_MSG, has entry point
+**F90_MSG**		
+(atcWDM) calls LOG_MSG, has entry point
 
 **INQUIRE_NAME**	
 given a file name, return its unit number if it is open, else return first available unit number
@@ -22,10 +22,10 @@ given a file name, return its unit number if it is open, else return first avail
 **F90_WDBOPN**	
 (IHM) given a wdm file name and a read-only flag, open the wdm file
 
-**F90_WDBOPNR**	
+**F90_WDBOPNR**			
 (atcWDM) subroutine version of above, returns wdm file unit number and a retcod
 
-**GET_WDM_FUN**	
+**GET_WDM_FUN**			
 given a file unit number, return this one if it isn't in use, else the next available
 
 **F90_WDFLCL**	
