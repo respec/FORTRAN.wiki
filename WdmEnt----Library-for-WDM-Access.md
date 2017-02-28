@@ -1,4 +1,4 @@
-### LOG_MSG		
+**LOG_MSG**		
 write message to error.fil
 
 F90_MSG		(atcWDM) calls LOG_MSG, has entry point
