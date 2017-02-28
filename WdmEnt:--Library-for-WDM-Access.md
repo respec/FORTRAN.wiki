@@ -70,7 +70,7 @@ given a file unit number, return this one if it isn't in use, else the next avai
 **F90_WDLBAX**  	
 (atcWDM) add a new data-set label, but no search attributes or data, sets pointers
 
-**F90_WDDSDL ** 	
+**F90_WDDSDL** 	
 (atcWDM) delete a data set from the WDMSFL with no user interaction
 
 **F90_WDSAGY**  	
