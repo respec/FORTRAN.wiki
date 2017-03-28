@@ -2,7 +2,7 @@
 
 The purpose of this library is to provide a 64-bit compatible DLL for communication between an external program and WDM files.  The DLL includes the entry points described below.  Source code for the DLL is available here: [https://github.com/respec/FORTRAN/tree/master/f90apps/WdmEnt](https://github.com/respec/FORTRAN/tree/master/f90apps/WdmEnt)
 
-Test sequences are being developed for exercising all the entry points of the DLL from a dotNet application as well as from a Fortran program. For Fortran testing code, see [https://github.com/respec/FORTRAN/tree/master/f90apps/WdmEntDriverFortran](https://github.com/respec/FORTRAN/tree/master/f90apps/WdmEntDriverFortran).
+Test sequences are being developed for exercising all the entry points of the DLL from a dotNet application as well as from a Fortran program. For dotNet testing code, see [https://github.com/respec/FORTRAN/tree/master/vbDrivers/WdmEntDriverVB](https://github.com/respec/FORTRAN/tree/master/vbDrivers/WdmEntDriverVB).  For Fortran testing code, see [https://github.com/respec/FORTRAN/tree/master/f90apps/WdmEntDriverFortran](https://github.com/respec/FORTRAN/tree/master/f90apps/WdmEntDriverFortran).
 
 ### Compiling Procedures
 
