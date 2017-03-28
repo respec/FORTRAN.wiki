@@ -8,7 +8,7 @@ Test sequences are being developed for exercising all the entry points of the DL
 
 The WdmEnt DLL is rebuilt using the Visual Studio solution file [https://github.com/respec/FORTRAN/blob/master/f90apps/WdmEnt/WdmEnt15.sln](https://github.com/respec/FORTRAN/blob/master/f90apps/WdmEnt/WdmEnt15.sln).  This solution compiles both debug and release versions of Win32 and x64 versions of WdmEnt.dll.
 
-This solution uses the Intel FORTRAN Compiler from.  For distribution, the Intel redistributable files libifcoremd.dll and libmmd.dll are required along with the WdmEnt.dll.
+This solution uses the Intel FORTRAN Compiler from Intel Parallel Studio 2017.  For distribution, the Intel redistributable files libifcoremd.dll and libmmd.dll are required along with the WdmEnt.dll.
 
 ### Entry Points
 
