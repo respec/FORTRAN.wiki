@@ -21,17 +21,6 @@ If you have modified any of the HSPF sequential files in C:\FORTRAN\lib3.0\msg\h
 - at the prompt type 'o' for overwrite
 
 
-To recompile the HSPF dynamic wave f95 code:
-
-The HSPF125 library consists of the base FORTRAN code that makes up this and earlier versions of HSPF, along with FORTRAN 95 code that was ported from SWMM for the HSPF dynamic wave routing option added in HSPF version 12.4.
-
-If this is the first time you are compiling the HSPF library on this computer, or if the .f95 code has changed, do the following:
-- open a command (dos) prompt
-- change directory to C:\FORTRAN\lib3.0\src\hspf125
-- type 'compile_f95'
-- an output file from the compile will be written to C:\FORTRAN\lib3.0\src\hspf125\compile_f95.out.   Open this file with a text editor and check for compiling errors.  Note that you may see linking errors; these are not a problem because they will be resolved in subsequent steps.
-
-
 To set the version number for the DLL:
 
 - open a command (dos) prompt
